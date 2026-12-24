@@ -8,3 +8,4 @@ This branch contains reproducibility materials for the three submitted issues.
 - [Issue #592 Llama / OLMo 2 extension archive](issue-592-model-extension-2026-12-19.zip) contains the two-model performance matrices, raw logs, benchmark scripts, environment metadata, and validation logs.
 - [Qwen3.5 extension archive](issue-722-evidence.zip) contains text, image and video validation, performance matrices, Trainer checks, reproduction scripts and raw logs.
 - [Shared-cache refactor validation](issue-592-capability-refactor-evidence.zip) contains CUDA Graph lifecycle checks and a two-round before/after rollout comparison for Qwen3.5-2B.
+- [MiniCPM-V / Phi-4 Multimodal extension archive](issue-592-phi-minicpm-evidence.zip) contains text/image validation, paired performance results, Trainer updates and restore checks, raw logs, portable reproduction runners and the single-GPU capacity limits.
